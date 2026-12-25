@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { processStargazers, renderChart } from "./chart.js";
 
 describe("Large-Scale Fuzz Testing (fast-check)", () => {

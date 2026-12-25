@@ -1,46 +1,46 @@
 {
-  "name": "generate-star-history",
-  "version": "1.0.0",
-  "description": "GitHub Action to generate an SVG star history chart",
-  "main": "dist/index.js",
-  "type": "module",
-  "scripts": {
-    "build": "tsc && ncc build dist-tsc/index.js -o dist --source-map --license licenses.txt",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:fuzz": "vitest run src/fuzz.test.ts",
-    "test:local": "tsx scripts/test-local.ts",
-    "lint": "eslint . --no-error-on-unmatched-pattern",
-    "format": "prettier --write \"src/**/*.{ts,json,md}\"",
-    "depcruise": "depcruise src --config .dependency-cruiser.js",
-    "prepare": "husky"
-  },
-  "dependencies": {
-    "@actions/core": "^3.0.1",
-    "@actions/github": "^9.1.1"
-  },
-  "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "@types/node": "^26.1.2",
-    "@vercel/ncc": "^0.44.1",
-    "dependency-cruiser": "^18.1.0",
-    "eslint": "^10.8.0",
-    "eslint-config-prettier": "^10.1.8",
-    "fast-check": "^4.9.0",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.2.0",
-    "prettier": "^3.9.6",
-    "tsx": "^4.23.1",
-    "typedoc": "^0.28.20",
-    "typescript": "^7.0.2",
-    "vitest": "^4.1.10"
-  },
-  "lint-staged": {
-    "*.ts": [
-      "prettier --write"
-    ],
-    "*.{json,md}": [
-      "prettier --write"
-    ]
-  }
+	"name": "generate-star-history",
+	"version": "1.0.0",
+	"description": "GitHub Action to generate an SVG star history chart",
+	"main": "dist/index.js",
+	"type": "module",
+	"scripts": {
+		"build": "tsc && ncc build dist-tsc/index.js -o dist --source-map --license licenses.txt",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:fuzz": "vitest run src/fuzz.test.ts",
+		"test:local": "tsx scripts/test-local.ts",
+		"lint": "eslint . --no-error-on-unmatched-pattern",
+		"format": "prettier --write \"src/**/*.{ts,json,md}\"",
+		"depcruise": "depcruise src --config .dependency-cruiser.js",
+		"prepare": "husky"
+	},
+	"dependencies": {
+		"@actions/core": "^3.0.1",
+		"@actions/github": "^9.1.1"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^26.6.12",
+		"@vercel/ncc": "^0.45.1",
+		"dependency-cruiser": "^18.9.1",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.2.0",
+		"fast-check": "^5.0.1",
+		"husky": "^9.1.7",
+		"lint-staged": "^17.7.1",
+		"prettier": "^3.10.3",
+		"tsx": "^4.23.16",
+		"typedoc": "^0.28.20",
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
+	},
+	"lint-staged": {
+		"*.ts": [
+			"prettier --write"
+		],
+		"*.{json,md}": [
+			"prettier --write"
+		]
+	}
 }

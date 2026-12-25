@@ -2,8 +2,14 @@ packages:
   - "."
 allowBuilds:
   esbuild: true
-peerDependencyRules:
-  allowedVersions:
-    typescript: 7
 trustPolicy: "no-downgrade"
 minimumReleaseAge: 2880 # 2 days in mins
+overrides:
+  # Widen TypeScript peer ranges to v7 (replaces peerDependencyRules)
+  "typescript:peer": "7"
+  # 14.4.0 lacks trusted provenance; 14.3.4 fixes advisories
+  markdown-it: 14.3.4
+  # Pinned patched 8.x; 8.4.6 not yet past minimumReleaseAge
+  vite: 8.4.5
+  # typedoc range stays on vulnerable 10.x; patch only in 11.x
+  minimatch: 11.0.22
